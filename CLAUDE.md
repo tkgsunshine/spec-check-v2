@@ -13,3 +13,7 @@
   - 雇用形態が無職（`UNEMPLOYED`）以外の場合は、業種、職種、役職（選択肢がある雇用形態のみ）、企業名または企業規模のどちらか一方も必須。
 - 居住地は未指定なら東京都（`prefectureId` 13）を既定値とする。未選択でも弾かない。
 - 上記以外（体脂肪率、顔写真、IQ、資産・負債、語学、婚姻状況、MBTI、SNS フォロワー数など）は任意。
+
+## UI/UX スキル
+- `.claude/skills/ui-ux-pro-max/` に UI/UX Pro Max（nextlevelbuilder/ui-ux-pro-max-skill、MIT、commit b8120d2 時点）を入れている。画面の設計・改修・UIレビューのときに使う。
+- 更新するときは配布元の `.claude/skills/ui-ux-pro-max/` を丸ごと差し替える（`scripts/tests/` は入れていない）。
